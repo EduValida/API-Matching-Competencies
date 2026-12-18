@@ -1,9 +1,5 @@
 # API – Matching Competencies
 
-[![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)]()
-[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)]()
-[![License](https://img.shields.io/badge/license-MIT-green)]()
-
 ## Sobre o projeto
 
 O **API – Matching Competencies** é uma demo da API que será utilizada pelo EduValida para fazer o match de competências entre docuemntos acadêmicos e trilhas formativas.
