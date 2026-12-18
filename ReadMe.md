@@ -54,7 +54,16 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 6. Execute a aplicação
+### 6. Uso do modelo local
+
+```bash
+ollama serve
+ollama pull *tag do modelo*
+```
+
+*colocar a mesma tag no campo do modelo*
+
+### 7. Execute a aplicação
 
 ```bash
 uvicorn main:app --reload
